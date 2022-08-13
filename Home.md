@@ -1,6 +1,6 @@
 ## Welcome to the JobChoice wiki!
 
-## 1. Source Code Depository (or Source Code Control) 
+1. Source Code Depository (or Source Code Control) 
     * GitHub 
       > วิธีการสมัคร (Registration)
 
